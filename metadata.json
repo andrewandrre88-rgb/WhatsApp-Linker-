@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp Linker & Formatter",
+  "description": "Bulk format phone numbers and generate direct WhatsApp chat links with country code detection.",
+  "requestFramePermissions": []
+}
